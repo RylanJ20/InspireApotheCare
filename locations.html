@@ -1,281 +1,164 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Locations &amp; Hours | Inspire ApotheCare Pharmacy</title>
-  <meta name="description" content="Find an Inspire ApotheCare Pharmacy near you. 5 locations across Elizabethtown, Radcliff, and Vine Grove, KY. Get directions, hours, and phone numbers." />
-  <!-- Open Graph -->
-  <meta property="og:title" content="Locations &amp; Hours | Inspire ApotheCare Pharmacy" />
-  <meta property="og:description" content="5 pharmacy locations across Elizabethtown, Radcliff, and Vine Grove, KY. Find hours, phone numbers, and one-tap directions." />
-  <meta property="og:image" content="assets/images/Logo.png" />
-  <meta property="og:url" content="https://www.inspirerx.com/locations" />
-  <meta property="og:type" content="website" />
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800&family=Noto+Sans:wght@300;400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
-  <!-- Security -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src https://maps.google.com;" />
-  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
-  <meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'inline-speculation-rules'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src https://www.google.com;" />
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Locations &amp; Hours | Inspire ApotheCare Pharmacy</title>
+<meta name="description" content="Find an Inspire ApotheCare Pharmacy near you. 5 locations across Elizabethtown, Radcliff, and Vine Grove, KY. Get directions, hours, and phone numbers." />
+<meta property="og:title" content="Locations &amp; Hours | Inspire ApotheCare Pharmacy" />
+<meta property="og:description" content="5 pharmacy locations across Elizabethtown, Radcliff, and Vine Grove, KY. Find hours, phone numbers, and one-tap directions." />
+<meta property="og:image" content="https://www.inspirerx.com/assets/images/Logo.png" />
+<meta property="og:url" content="https://www.inspirerx.com/locations" />
+<meta property="og:type" content="website" />
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.css?v=10">
+<link rel="expect" href="#main" blocking="render">
+<script src="/js/main.js?v=12"></script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/assets/*"}}]},"eagerness":"moderate"}]}</script>
 </head>
-<body>
+<body class="page-locations">
 
-  <a href="#main-content" class="skip-link">Skip to main content</a>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.2 13.9-1.2 8.1 5-3 5 3-1.2-8.1"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="3"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></symbol>
+    <symbol id="i-van" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h13v11H1z"/><path d="M14 9h5l4 4v4h-9"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+  </defs>
+</svg>
 
-  <!-- ─── Navigation ──────────────────────────────────────── -->
-  <header class="site-header">
-    <nav class="nav" aria-label="Main navigation">
-      <div class="nav__inner">
-        <a href="/" class="nav__logo" aria-label="Inspire ApotheCare Pharmacy home">
-          <img src="assets/images/Logo.png" alt="Inspire ApotheCare Pharmacy logo" width="160" height="44" />
-        </a>
-        <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
-          </svg>
-        </button>
-        <ul class="nav__links" id="nav-links" role="list">
-          <li><a href="/#services">Services</a></li>
-          <li><a href="/#why-us">About Us</a></li>
-          <li><a href="/#reviews">Reviews</a></li>
-          <li><a href="/locations" class="active">Locations</a></li>
-          <li><a href="/careers">Careers</a></li>
-          <li><a href="/#contact">Contact</a></li>
-        </ul>
-        <a href="tel:+12707630303" class="nav__cta" aria-label="Call Inspire ApotheCare Pharmacy">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.9 19.79 19.79 0 0 1 1.61 5.26 2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          Call Us
-        </a>
-      </div>
+<a class="skip" href="#main">Skip to main content</a>
+
+
+<header class="site-header" id="top">
+  <div class="wrap head-in">
+    <a href="/" class="brand"><img src="/assets/images/Logo.png" alt="Inspire ApotheCare Pharmacy, home" width="176" height="32"></a>
+    <nav aria-label="Main">
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><svg class="ico mb-ico" viewBox="0 0 24 24" aria-hidden="true"><path class="mb-l1" d="M4 7h16"/><path class="mb-l2" d="M4 12h16"/><path class="mb-l3" d="M4 17h16"/></svg><span class="mb-label">Menu</span></button>
+      <ul id="menu" class="menu">
+        <li class="menu-home"><a href="/">Home</a></li>
+        <li><a href="/#services">Services</a></li>
+        <li><a href="/#about">About us</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="/locations" aria-current="page">Locations</a></li>
+        <li><a href="/careers">Careers</a></li>
+      </ul>
     </nav>
-  </header>
+    <a class="btn btn-call" href="tel:+12707630303"><svg class="ico ring"><use href="#i-phone"/></svg><span>Call a store</span></a>
+  </div>
+</header>
 
-  <main id="main-content">
-
-    <!-- ─── Locations Hero ────────────────────────────────── -->
-    <section class="section" aria-labelledby="locations-title" style="padding-bottom:var(--sp-8);">
-      <div class="section__inner">
-        <header class="section__header">
-          <span class="section__eyebrow">Our Locations</span>
-          <h1 class="section__title" id="locations-title">5 Pharmacies Serving Hardin County</h1>
-          <p class="section__desc">Find the Inspire ApotheCare Pharmacy location nearest you. Each pharmacy offers personalized service, fast prescription filling, and the care you deserve.</p>
-        </header>
-      </div>
-    </section>
-
-    <!-- ─── Location Cards ────────────────────────────────── -->
-    <section class="section section--alt" aria-label="Pharmacy locations" style="padding-top:var(--sp-8);">
-      <div class="section__inner">
-        <div class="locations-grid">
-
-          <!-- N. Mulberry (Main) -->
-          <div class="location-card" data-phone="+12707630303">
-            <div class="location-card__badge">Main Location</div>
-            <h2 class="location-card__name">Elizabethtown — N. Mulberry</h2>
-            <p class="location-card__address">1016 N. Mulberry St, Elizabethtown, KY 42701</p>
-            <div class="location-card__details">
-              <div class="location-card__hours">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                <span>Mon–Fri 9am–6pm</span>
-              </div>
-              <div class="location-card__phone-info">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.9 19.79 19.79 0 0 1 1.61 5.26 2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                <span>Fax: 270-763-1111</span>
-              </div>
-            </div>
-            <div class="location-card__actions">
-              <a href="tel:+12707630303" class="btn-primary location-card__call">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.9 19.79 19.79 0 0 1 1.61 5.26 2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                (270) 763-0303
-              </a>
-              <a href="https://www.google.com/maps/dir/?api=1&destination=1016+N+Mulberry+St+Elizabethtown+KY+42701&destination_place_id=ChIJkesZc5rvaIgRXJ3IbqMy4Kc" target="_blank" rel="noopener noreferrer" class="btn-outline location-card__directions">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                Get Directions
-              </a>
-            </div>
-            <div class="location-card__map">
-              <iframe src="https://maps.google.com/maps?q=1016+N+Mulberry+St,+Elizabethtown,+KY+42701&output=embed" width="100%" height="200" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of Inspire ApotheCare Pharmacy N. Mulberry location"></iframe>
-            </div>
-          </div>
-
-          <!-- Woodland Drive -->
-          <div class="location-card" data-phone="+12707390303">
-            <h2 class="location-card__name">Elizabethtown — Woodland Dr</h2>
-            <p class="location-card__address">1239 Woodland Dr Ste 102, Elizabethtown, KY 42701</p>
-            <div class="location-card__details">
-              <div class="location-card__hours">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                <span>Mon–Fri 9am–6pm · Sat 9am–1pm <em>(Drive-thru Only)</em></span>
-              </div>
-              <div class="location-card__phone-info">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.9 19.79 19.79 0 0 1 1.61 5.26 2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                <span>Fax: 270-234-0101</span>
-              </div>
-            </div>
-            <div class="location-card__actions">
-              <a href="tel:+12707390303" class="btn-primary location-card__call">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.9 19.79 19.79 0 0 1 1.61 5.26 2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                (270) 739-0303
-              </a>
-              <a href="https://www.google.com/maps/dir/?api=1&destination=1239+Woodland+Dr+Ste+102+Elizabethtown+KY+42701" target="_blank" rel="noopener noreferrer" class="btn-outline location-card__directions">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                Get Directions
-              </a>
-            </div>
-            <div class="location-card__map">
-              <iframe src="https://maps.google.com/maps?q=1239+Woodland+Dr+Ste+102,+Elizabethtown,+KY+42701&output=embed" width="100%" height="200" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of Inspire ApotheCare Pharmacy Woodland Dr location"></iframe>
-            </div>
-          </div>
-
-          <!-- N. Dixie Ave -->
-          <div class="location-card" data-phone="+12709820303">
-            <h2 class="location-card__name">Elizabethtown — N. Dixie Ave</h2>
-            <p class="location-card__address">1028 N Dixie Ave Ste 100, Elizabethtown, KY 42701</p>
-            <div class="location-card__details">
-              <div class="location-card__hours">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                <span>Mon–Fri 9am–7pm · Sat 9am–3pm · Sun 1pm–5pm</span>
-              </div>
-              <div class="location-card__phone-info">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.9 19.79 19.79 0 0 1 1.61 5.26 2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                <span>Fax: 270-982-2183</span>
-              </div>
-            </div>
-            <div class="location-card__actions">
-              <a href="tel:+12709820303" class="btn-primary location-card__call">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.9 19.79 19.79 0 0 1 1.61 5.26 2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                (270) 982-0303
-              </a>
-              <a href="https://www.google.com/maps/dir/?api=1&destination=1028+N+Dixie+Ave+Ste+100+Elizabethtown+KY+42701" target="_blank" rel="noopener noreferrer" class="btn-outline location-card__directions">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                Get Directions
-              </a>
-            </div>
-            <div class="location-card__map">
-              <iframe src="https://maps.google.com/maps?q=1028+N+Dixie+Ave+Ste+100,+Elizabethtown,+KY+42701&output=embed" width="100%" height="200" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of Inspire ApotheCare Pharmacy N. Dixie Ave location"></iframe>
-            </div>
-          </div>
-
-          <!-- Radcliff -->
-          <div class="location-card" data-phone="+12703520303">
-            <h2 class="location-card__name">Radcliff</h2>
-            <p class="location-card__address">189 E Lincoln Trail Blvd, Radcliff, KY 40160</p>
-            <div class="location-card__details">
-              <div class="location-card__hours">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                <span>Mon–Fri 9am–7pm · Sat 9am–3pm</span>
-              </div>
-              <div class="location-card__phone-info">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.9 19.79 19.79 0 0 1 1.61 5.26 2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                <span>Fax: 270-352-0101</span>
-              </div>
-            </div>
-            <div class="location-card__actions">
-              <a href="tel:+12703520303" class="btn-primary location-card__call">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.9 19.79 19.79 0 0 1 1.61 5.26 2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                (270) 352-0303
-              </a>
-              <a href="https://www.google.com/maps/dir/?api=1&destination=189+E+Lincoln+Trail+Blvd+Radcliff+KY+40160" target="_blank" rel="noopener noreferrer" class="btn-outline location-card__directions">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                Get Directions
-              </a>
-            </div>
-            <div class="location-card__map">
-              <iframe src="https://maps.google.com/maps?q=189+E+Lincoln+Trail+Blvd,+Radcliff,+KY+40160&output=embed" width="100%" height="200" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of Inspire ApotheCare Pharmacy Radcliff location"></iframe>
-            </div>
-          </div>
-
-          <!-- Vine Grove -->
-          <div class="location-card" data-phone="+12708775111">
-            <h2 class="location-card__name">Vine Grove</h2>
-            <p class="location-card__address">107 Crutcher St, Vine Grove, KY 40175</p>
-            <div class="location-card__details">
-              <div class="location-card__hours">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                <span>Mon–Fri 9am–6pm · Sat 9am–1pm</span>
-              </div>
-              <div class="location-card__phone-info">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.9 19.79 19.79 0 0 1 1.61 5.26 2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                <span>Fax: 270-877-1333</span>
-              </div>
-            </div>
-            <div class="location-card__actions">
-              <a href="tel:+12708775111" class="btn-primary location-card__call">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.9 19.79 19.79 0 0 1 1.61 5.26 2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                (270) 877-5111
-              </a>
-              <a href="https://www.google.com/maps/dir/?api=1&destination=107+Crutcher+St+Vine+Grove+KY+40175" target="_blank" rel="noopener noreferrer" class="btn-outline location-card__directions">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                Get Directions
-              </a>
-            </div>
-            <div class="location-card__map">
-              <iframe src="https://maps.google.com/maps?q=107+Crutcher+St,+Vine+Grove,+KY+40175&output=embed" width="100%" height="200" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of Inspire ApotheCare Pharmacy Vine Grove location"></iframe>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ─── Footer ─────────────────────────────────────────── -->
-  <footer class="footer">
-    <div class="footer__inner">
-      <div class="footer__brand">
-        <img src="assets/images/Logo.png" alt="Inspire ApotheCare Pharmacy" class="footer__logo" width="160" height="40" />
-        <p class="footer__tagline">Independent pharmacy serving Elizabethtown, Radcliff &amp; Vine Grove — delivering personal care, trusted expertise, and a community connection.</p>
-      </div>
-      <nav class="footer__col" aria-label="Services footer links">
-        <h4>Services</h4>
-        <ul>
-          <li><a href="/#services">Prescription Filling</a></li>
-          <li><a href="/#services">Compounding</a></li>
-          <li><a href="/#services">Delivery</a></li>
-          <li><a href="/#services">Immunizations</a></li>
-        </ul>
-      </nav>
-      <nav class="footer__col" aria-label="Quick links footer">
-        <h4>Quick Links</h4>
-        <ul>
-          <li><a href="/#why-us">About Us</a></li>
-          <li><a href="/#reviews">Patient Reviews</a></li>
-          <li><a href="/locations">Locations &amp; Hours</a></li>
-          <li><a href="/careers">Careers</a></li>
-          <li><a href="/#insurance">Insurance</a></li>
-          <li><a href="tel:+12707630303">Call Us</a></li>
-        </ul>
-      </nav>
-      <nav class="footer__col" aria-label="Social links">
-        <h4>Connect</h4>
-        <ul>
-          <li><a href="https://www.yelp.com/biz/inspire-rx-pharmacy-elizabethtown" target="_blank" rel="noopener noreferrer">Yelp</a></li>
-          <li><a href="https://search.google.com/local/writereview?placeid=ChIJkesZc5rvaIgRXJ3IbqMy4Kc" target="_blank" rel="noopener noreferrer">Google Reviews</a></li>
-        </ul>
-      </nav>
+<main id="main">
+<section class="page-head" aria-labelledby="page-h">
+  <div class="blob" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="eyebrow">Our locations</p>
+    <h1 id="page-h">5 pharmacies serving Hardin County</h1>
+    <p>Find the Inspire ApotheCare Pharmacy nearest you. Each store offers personalized service, fast prescription filling and the care you deserve.</p>
+  </div>
+</section>
+<section class="locs locs-page" aria-label="Pharmacy locations">
+  <svg class="wave-top" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60V30C180 0 360 0 540 22s360 38 540 16 270-32 360-24V60Z"/></svg>
+  <div class="wrap">
+    <p class="locs-note reveal">Hours may change on holidays. Call your store to confirm.</p>
+    <div class="loc-grid stagger">
+      <article class="loc" data-hours="1-5:9-18"><div class="loc-in">
+        <p class="town-name">Elizabethtown <span class="main-pill">Main</span></p>
+        <h2>N. Mulberry St</h2>
+        <p class="addr">1016 N. Mulberry St<br>Elizabethtown, KY 42701</p>
+        <p class="hours">Mon–Fri 9am–6pm</p>
+        <p class="today" hidden></p>
+        <p class="fax">Fax: 270-763-1111</p>
+        <div class="loc-acts"><a class="btn btn-sm btn-sun" href="tel:+12707630303"><svg class="ico"><use href="#i-phone"/></svg>(270) 763-0303</a><a class="btn btn-sm btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=1016+N+Mulberry+St+Elizabethtown+KY+42701&amp;destination_place_id=ChIJkesZc5rvaIgRXJ3IbqMy4Kc" rel="noopener noreferrer" target="_blank" aria-label="Directions to N. Mulberry St (opens Google Maps)"><svg class="ico"><use href="#i-pin"/></svg>Directions</a></div>
+        <div class="loc-map" data-src="https://www.google.com/maps?q=1016+N+Mulberry+St,+Elizabethtown,+KY+42701&amp;output=embed" data-title="Map of the N. Mulberry St store, Elizabethtown, KY 42701"><button type="button" class="map-load"><svg class="ico"><use href="#i-pin"/></svg>Show map</button><noscript><iframe src="https://www.google.com/maps?q=1016+N+Mulberry+St,+Elizabethtown,+KY+42701&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Map of the N. Mulberry St store, Elizabethtown, KY 42701"></iframe></noscript></div>
+      </div></article>
+      <article class="loc" data-hours="1-5:9-18;6:9-13"><div class="loc-in">
+        <p class="town-name">Elizabethtown</p>
+        <h2>Woodland Dr</h2>
+        <p class="addr">1239 Woodland Dr, Ste 102<br>Elizabethtown, KY 42701</p>
+        <p class="loc-note">Compounding available here</p>
+        <p class="hours">Mon–Fri 9am–6pm<br>Sat 9am–1pm (drive-thru only)</p>
+        <p class="today" hidden></p>
+        <p class="fax">Fax: 270-234-0101</p>
+        <div class="loc-acts"><a class="btn btn-sm btn-sun" href="tel:+12707390303"><svg class="ico"><use href="#i-phone"/></svg>(270) 739-0303</a><a class="btn btn-sm btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=1239+Woodland+Dr+Ste+102+Elizabethtown+KY+42701" rel="noopener noreferrer" target="_blank" aria-label="Directions to Woodland Dr (opens Google Maps)"><svg class="ico"><use href="#i-pin"/></svg>Directions</a></div>
+        <div class="loc-map" data-src="https://www.google.com/maps?q=1239+Woodland+Dr+Ste+102,+Elizabethtown,+KY+42701&amp;output=embed" data-title="Map of the Woodland Dr store, Elizabethtown, KY 42701"><button type="button" class="map-load"><svg class="ico"><use href="#i-pin"/></svg>Show map</button><noscript><iframe src="https://www.google.com/maps?q=1239+Woodland+Dr+Ste+102,+Elizabethtown,+KY+42701&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Map of the Woodland Dr store, Elizabethtown, KY 42701"></iframe></noscript></div>
+      </div></article>
+      <article class="loc" data-hours="1-5:9-19;6:9-15;0:13-17"><div class="loc-in">
+        <p class="town-name">Elizabethtown</p>
+        <h2>N. Dixie Ave</h2>
+        <p class="addr">1028 N Dixie Ave, Ste 100<br>Elizabethtown, KY 42701</p>
+        <p class="loc-note">Open 7 days</p>
+        <p class="hours">Mon–Fri 9am–7pm<br>Sat 9am–3pm · Sun 1pm–5pm</p>
+        <p class="today" hidden></p>
+        <p class="fax">Fax: 270-982-2183</p>
+        <div class="loc-acts"><a class="btn btn-sm btn-sun" href="tel:+12709820303"><svg class="ico"><use href="#i-phone"/></svg>(270) 982-0303</a><a class="btn btn-sm btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=1028+N+Dixie+Ave+Ste+100+Elizabethtown+KY+42701" rel="noopener noreferrer" target="_blank" aria-label="Directions to N. Dixie Ave (opens Google Maps)"><svg class="ico"><use href="#i-pin"/></svg>Directions</a></div>
+        <div class="loc-map" data-src="https://www.google.com/maps?q=1028+N+Dixie+Ave+Ste+100,+Elizabethtown,+KY+42701&amp;output=embed" data-title="Map of the N. Dixie Ave store, Elizabethtown, KY 42701"><button type="button" class="map-load"><svg class="ico"><use href="#i-pin"/></svg>Show map</button><noscript><iframe src="https://www.google.com/maps?q=1028+N+Dixie+Ave+Ste+100,+Elizabethtown,+KY+42701&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Map of the N. Dixie Ave store, Elizabethtown, KY 42701"></iframe></noscript></div>
+      </div></article>
+      <article class="loc" data-hours="1-5:9-19;6:9-15"><div class="loc-in">
+        <p class="town-name">Radcliff</p>
+        <h2>E Lincoln Trail Blvd</h2>
+        <p class="addr">189 E Lincoln Trail Blvd<br>Radcliff, KY 40160</p>
+        <p class="hours">Mon–Fri 9am–7pm<br>Sat 9am–3pm</p>
+        <p class="today" hidden></p>
+        <p class="fax">Fax: 270-352-0101</p>
+        <div class="loc-acts"><a class="btn btn-sm btn-sun" href="tel:+12703520303"><svg class="ico"><use href="#i-phone"/></svg>(270) 352-0303</a><a class="btn btn-sm btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=189+E+Lincoln+Trail+Blvd+Radcliff+KY+40160" rel="noopener noreferrer" target="_blank" aria-label="Directions to E Lincoln Trail Blvd (opens Google Maps)"><svg class="ico"><use href="#i-pin"/></svg>Directions</a></div>
+        <div class="loc-map" data-src="https://www.google.com/maps?q=189+E+Lincoln+Trail+Blvd,+Radcliff,+KY+40160&amp;output=embed" data-title="Map of the E Lincoln Trail Blvd store, Radcliff, KY 40160"><button type="button" class="map-load"><svg class="ico"><use href="#i-pin"/></svg>Show map</button><noscript><iframe src="https://www.google.com/maps?q=189+E+Lincoln+Trail+Blvd,+Radcliff,+KY+40160&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Map of the E Lincoln Trail Blvd store, Radcliff, KY 40160"></iframe></noscript></div>
+      </div></article>
+      <article class="loc" data-hours="1-5:9-18;6:9-13"><div class="loc-in">
+        <p class="town-name">Vine Grove</p>
+        <h2>Crutcher St</h2>
+        <p class="addr">107 Crutcher St<br>Vine Grove, KY 40175</p>
+        <p class="hours">Mon–Fri 9am–6pm<br>Sat 9am–1pm</p>
+        <p class="today" hidden></p>
+        <p class="fax">Fax: 270-877-1333</p>
+        <div class="loc-acts"><a class="btn btn-sm btn-sun" href="tel:+12708775111"><svg class="ico"><use href="#i-phone"/></svg>(270) 877-5111</a><a class="btn btn-sm btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=107+Crutcher+St+Vine+Grove+KY+40175" rel="noopener noreferrer" target="_blank" aria-label="Directions to Crutcher St (opens Google Maps)"><svg class="ico"><use href="#i-pin"/></svg>Directions</a></div>
+        <div class="loc-map" data-src="https://www.google.com/maps?q=107+Crutcher+St,+Vine+Grove,+KY+40175&amp;output=embed" data-title="Map of the Crutcher St store, Vine Grove, KY 40175"><button type="button" class="map-load"><svg class="ico"><use href="#i-pin"/></svg>Show map</button><noscript><iframe src="https://www.google.com/maps?q=107+Crutcher+St,+Vine+Grove,+KY+40175&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Map of the Crutcher St store, Vine Grove, KY 40175"></iframe></noscript></div>
+      </div></article>
+      <aside class="loc loc-promo"><div class="loc-in">
+        <span class="promo-ic"><svg><use href="#i-van"/></svg></span>
+        <h2>Can't make it in?</h2>
+        <p class="hours">We deliver for free anywhere in Elizabethtown, Radcliff and Vine Grove. Call any store to set it up.</p>
+        <div class="loc-acts"><a class="btn btn-sm btn-sun" href="/#delivery">How delivery works</a></div>
+      </div></aside>
     </div>
-    <div class="footer__bottom">
-      <p class="footer__copy">&copy; 2025 Inspire ApotheCare Pharmacy &middot; Elizabethtown, KY &middot; All rights reserved.</p>
-      <div class="footer__legal">
-        <a href="/privacy">Privacy Policy</a>
-        <a href="/accessibility">Accessibility</a>
-      </div>
-      <div class="footer__badge" aria-label="6x Best Pharmacy award by The News Enterprise, 2020 to 2025">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-        6&times; Best Pharmacy &middot; The News Enterprise &middot; 2020&ndash;2025
-      </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img src="/assets/images/Logo.png" alt="Inspire ApotheCare Pharmacy" width="198" height="36" loading="lazy">
+      <p>Independent pharmacy serving Elizabethtown, Radcliff &amp; Vine Grove, delivering personal care, trusted expertise and a community connection.</p>
     </div>
-  </footer>
+    <div><h3>Services</h3><ul><li><a href="/#services">Prescription filling</a></li><li><a href="/#services">Compounding</a></li><li><a href="/#delivery">Delivery</a></li><li><a href="/#services">Vaccines</a></li></ul></div>
+    <div><h3>Visit</h3><ul><li><a href="/locations">Locations &amp; hours</a></li><li><a href="/careers">Careers</a></li><li><a href="/#faq">FAQ</a></li><li><a href="tel:+12707630303">Call us</a></li></ul></div>
+    <div><h3>Connect</h3><ul><li><a href="https://www.yelp.com/biz/inspire-rx-pharmacy-elizabethtown" rel="noopener noreferrer" target="_blank">Yelp</a></li><li><a href="https://search.google.com/local/reviews?placeid=ChIJkesZc5rvaIgRXJ3IbqMy4Kc" rel="noopener noreferrer" target="_blank">Google reviews</a></li></ul></div>
+  </div>
+  <div class="wrap foot-base">
+    <p>© 2026 Inspire ApotheCare Pharmacy · Elizabethtown, KY</p>
+    <p><a href="/privacy">Privacy</a> · <a href="/accessibility">Accessibility</a></p>
+  </div>
+</footer>
 
-  <button class="back-to-top" aria-label="Back to top">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
-  </button>
+<div class="mobile-bar" aria-label="Quick actions">
+  <a class="btn btn-primary" href="tel:+12707630303"><svg class="ico"><use href="#i-phone"/></svg>Call</a>
+  <a class="btn btn-alt" href="/locations"><svg class="ico"><use href="#i-pin"/></svg>Stores</a>
+</div>
 
-  <script src="js/main.js"></script>
 </body>
 </html>
