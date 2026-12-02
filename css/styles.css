@@ -67,6 +67,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .btn-call{padding:10px 16px}
 }
 .menu a{white-space:nowrap}
+/* "Home" only appears in the phone menu; on desktop the logo does that job */
+@media (min-width:901px){.menu-home{display:none}}
 .menu a:hover{background:var(--pink)}
 .menu-btn{display:none;align-items:center;gap:8px;font-weight:800;padding:10px 14px;border-radius:999px;min-height:46px;box-shadow:inset 0 0 0 2px var(--plum)}
 
@@ -300,7 +302,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 
 /* ---------- Careers page ---------- */
-.menu a[aria-current="page"]{background:var(--pink)}
+.menu a.is-current,html:not(.js) .menu a[aria-current="page"]{background:var(--pink)}
 .hero-sm{padding-bottom:24px}
 .openings,.why-work{background:var(--white)}
 .job{max-width:900px;margin:0 auto;background:#fff;border:2px solid var(--line);border-radius:32px;padding:40px 44px;box-shadow:0 6px 0 var(--line)}
@@ -385,7 +387,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @media (min-width:901px){
   .site-header nav{position:relative} /* desktop only: the dropdown on phones anchors to the full header */
   .has-pill .menu{position:relative;z-index:1}
-  .has-pill .menu a:hover,.has-pill .menu a[aria-current="page"]{background:none}
+  .has-pill .menu a:hover,.has-pill .menu a[aria-current="page"],.has-pill .menu a.is-current{background:none}
 }
 @media (max-width:900px){.nav-pill{display:none}}
 
@@ -473,6 +475,16 @@ html:has(.call-sheet[open]){overflow:hidden}
 .fax{font-size:14.5px;color:#BDB4D1}
 .loc-map{margin-top:14px;border-radius:14px;overflow:hidden;background:rgba(255,255,255,.06);aspect-ratio:16/10}
 .loc-map iframe{display:block;width:100%;height:100%;border:0}
+/* Map placeholder until the map is loaded (on tap on phones, on scroll on desktop) */
+.loc-map[data-src]{display:grid;place-items:center;background:
+  linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px) 0 0/24px 24px,
+  linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px) 0 0/24px 24px,
+  rgba(255,255,255,.04)}
+.loc-map[data-src] > *{grid-area:1/1}
+.loc-map.loaded{background:rgba(255,255,255,.06)}
+.loc-map:focus{outline:none}
+.map-load{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:15px;min-height:44px;padding:0 18px;border-radius:999px;background:#fff;color:var(--plum);box-shadow:0 4px 0 rgba(0,0,0,.25)}
+.map-load:hover{background:var(--sun)}
 
 /* ---------- 404 page: a capsule for the "0" and a lost delivery van ---------- */
 .nf{position:relative;overflow:hidden;background:var(--pink);padding:48px 0 0;text-align:center}
@@ -646,10 +658,10 @@ html:has(.call-sheet[open]){overflow:hidden}
   .site-header{view-transition-name:site-header}
   .mobile-bar{view-transition-name:mobile-bar}
   ::view-transition-group(site-header){animation-duration:0s}
-  ::view-transition-old(root){animation:vt-out .22s cubic-bezier(.4,0,1,1) both}
-  ::view-transition-new(root){animation:vt-in .5s var(--out) .06s both}
-  @keyframes vt-out{to{opacity:0;transform:translateY(-14px) scale(.99)}}
-  @keyframes vt-in{from{opacity:0;transform:translateY(22px)}}
+  ::view-transition-old(root){animation:vt-out .14s cubic-bezier(.4,0,1,1) both}
+  ::view-transition-new(root){animation:vt-in .3s var(--out) both}
+  @keyframes vt-out{to{opacity:0;transform:translateY(-8px)}}
+  @keyframes vt-in{from{opacity:0;transform:translateY(12px)}}
 
 
   /* Back to top pops in with a spring and the arrow nudges upward on hover */
@@ -739,6 +751,16 @@ html:has(.call-sheet[open]){overflow:hidden}
 
   .mobile-bar{transition:transform .4s var(--spring),opacity .25s ease,visibility 0s linear 0s}
   .mobile-bar.away{transition:transform .3s var(--out),opacity .25s ease,visibility 0s linear .3s}
+
+  /* Moving between pages of the site: no intro replay, quicker reveals.
+     (First visits keep the full entrance; the 404 page always plays its scene.) */
+  html.quick .hero .hello,html.quick .hero .hand,html.quick .hero .w,html.quick .hero .lede,
+  html.quick .hero .ctas,html.quick .hero .blob,html.quick .hero .sticker,html.quick .hero .burst,
+  html.quick .page-head h1,html.quick .page-head p,html.quick .page-head .updated,
+  html.quick .mobile-bar{animation:none}
+  html.quick .hero .hl::after{animation:none}
+  html.quick.js .reveal,html.quick.js .stagger > *{transition-duration:.35s}
+
   /* --- 5. Tactile micro-interactions --- */
   .btn{transition:transform .12s ease,box-shadow .12s ease,background-color .2s}
   .btn-primary:active{transform:translateY(4px);box-shadow:0 1px 0 var(--mag-d)}

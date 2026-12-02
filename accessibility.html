@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src 'none';" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'inline-speculation-rules'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src 'none';" />
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Accessibility | Inspire ApotheCare Pharmacy</title>
@@ -12,9 +12,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/styles.css?v=6">
+<link rel="stylesheet" href="/css/styles.css?v=10">
 <link rel="expect" href="#main" blocking="render">
-<script src="/js/main.js?v=7"></script>
+<script src="/js/main.js?v=10"></script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/assets/*"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body class="page-legal">
 
@@ -48,6 +49,7 @@
     <nav aria-label="Main">
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><svg class="ico mb-ico" viewBox="0 0 24 24" aria-hidden="true"><path class="mb-l1" d="M4 7h16"/><path class="mb-l2" d="M4 12h16"/><path class="mb-l3" d="M4 17h16"/></svg><span class="mb-label">Menu</span></button>
       <ul id="menu" class="menu">
+        <li class="menu-home"><a href="/">Home</a></li>
         <li><a href="/#services">Services</a></li>
         <li><a href="/locations">Locations</a></li>
         <li><a href="/#about">About us</a></li>

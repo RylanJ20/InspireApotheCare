@@ -1,8 +1,15 @@
-/* Inspire ApotheCare · Direction D prototype
+/* Inspire ApotheCare · site script
    Loaded in <head> so the `js` class lands before first paint (no flash of
    hidden-then-shown content). Everything else waits for DOMContentLoaded.
    No libraries, no scroll listeners: IntersectionObserver + rAF only. */
 document.documentElement.classList.add('js');
+// Arriving from another page of this site? Skip the intro animations so page
+// changes feel instant; first-time visitors still get the full entrance.
+try {
+  if (document.referrer && new URL(document.referrer).origin === location.origin) {
+    document.documentElement.classList.add('quick');
+  }
+} catch { /* unusual referrer: just play the intro */ }
 
 document.addEventListener('DOMContentLoaded', () => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -109,6 +116,31 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  /* ---------- Locations maps: load on demand ----------
+     Each Google map is heavy (~1 MB of scripts). Phones load one when its
+     "Show map" button is tapped; larger screens load them as they scroll near. */
+  const mapBoxes = [...document.querySelectorAll('.loc-map[data-src]')];
+  const loadMap = (box, focus) => {
+    if (box.classList.contains('loaded')) return;
+    const frame = document.createElement('iframe');
+    frame.src = box.dataset.src;
+    frame.title = box.dataset.title;
+    frame.loading = 'lazy';
+    frame.referrerPolicy = 'no-referrer-when-downgrade';
+    frame.allowFullscreen = true;
+    box.querySelector('.map-load')?.remove();
+    box.append(frame);
+    box.classList.add('loaded');
+    if (focus) { box.tabIndex = -1; box.focus({ preventScroll: true }); }
+  };
+  mapBoxes.forEach((box) => box.querySelector('.map-load')?.addEventListener('click', () => loadMap(box, true)));
+  if (mapBoxes.length && matchMedia('(min-width: 901px)').matches) {
+    const mapIO = new IntersectionObserver((entries) => {
+      for (const e of entries) if (e.isIntersecting) { loadMap(e.target, false); mapIO.unobserve(e.target); }
+    }, { rootMargin: '300px 0px' });
+    mapBoxes.forEach((box) => mapIO.observe(box));
+  }
+
   /* ---------- Delivery van fallback (no CSS scroll timelines) ---------- */
   const road = document.querySelector('.road');
   if (road && !reduce && !CSS.supports('animation-timeline: view()')) {
@@ -205,7 +237,14 @@ document.addEventListener('DOMContentLoaded', () => {
       pill.style.setProperty('--h', `${r.height}px`);
       pill.classList.add('on');
     };
-    const update = () => place(hovered || current);
+    // The phone menu's highlight follows the same "where am I" as the desktop pill.
+    // On the homepage, when no listed section is in view, that's Home.
+    const homeLink = links.find((a) => a.closest('.menu-home') && a.pathname === location.pathname);
+    const markCurrent = () => {
+      const here = current || homeLink || null;
+      links.forEach((a) => a.classList.toggle('is-current', a === here));
+    };
+    const update = () => { place(hovered || current); markCurrent(); };
 
     // Park the pill on the first tab (invisible) so its first appearance glides in
     place(links[0]);
@@ -271,15 +310,15 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelector('.brand')?.focus({ preventScroll: true });
   });
 
-  /* ---------- Logo: on the page it links to, glide back to the very top ---------- */
-  document.querySelector('.brand')?.addEventListener('click', (e) => {
+  /* ---------- Logo and phone-menu "Home": on the homepage, glide back to the top ---------- */
+  document.querySelectorAll('.brand, .menu-home a').forEach((link) => link.addEventListener('click', (e) => {
     const url = new URL(e.currentTarget.href);
     if (url.pathname !== location.pathname) return; // other pages: normal link home
     e.preventDefault();
     // Drop any #section from the address first: changing it mid-scroll cancels a smooth scroll
     history.replaceState(null, '', location.pathname + location.search);
     window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
-  });
+  }));
 
   /* ---------- Email links: assembled at runtime so scrapers can't harvest them ---------- */
   document.querySelectorAll('a[data-m][data-d]').forEach((a) => {

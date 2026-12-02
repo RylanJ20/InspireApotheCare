@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src https://www.google.com;" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'inline-speculation-rules'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src https://www.google.com;" />
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Locations &amp; Hours | Inspire ApotheCare Pharmacy</title>
@@ -17,9 +17,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/styles.css?v=6">
+<link rel="stylesheet" href="/css/styles.css?v=10">
 <link rel="expect" href="#main" blocking="render">
-<script src="/js/main.js?v=7"></script>
+<script src="/js/main.js?v=10"></script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/assets/*"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body class="page-locations">
 
@@ -49,6 +50,7 @@
     <nav aria-label="Main">
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><svg class="ico mb-ico" viewBox="0 0 24 24" aria-hidden="true"><path class="mb-l1" d="M4 7h16"/><path class="mb-l2" d="M4 12h16"/><path class="mb-l3" d="M4 17h16"/></svg><span class="mb-label">Menu</span></button>
       <ul id="menu" class="menu">
+        <li class="menu-home"><a href="/">Home</a></li>
         <li><a href="/#services">Services</a></li>
         <li><a href="/locations" aria-current="page">Locations</a></li>
         <li><a href="/#about">About us</a></li>
@@ -82,7 +84,7 @@
         <p class="today" hidden></p>
         <p class="fax">Fax: 270-763-1111</p>
         <div class="loc-acts"><a class="btn btn-sm btn-sun" href="tel:+12707630303"><svg class="ico"><use href="#i-phone"/></svg>(270) 763-0303</a><a class="btn btn-sm btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=1016+N+Mulberry+St+Elizabethtown+KY+42701&amp;destination_place_id=ChIJkesZc5rvaIgRXJ3IbqMy4Kc" rel="noopener noreferrer" target="_blank" aria-label="Directions to N. Mulberry St (opens Google Maps)"><svg class="ico"><use href="#i-pin"/></svg>Directions</a></div>
-        <div class="loc-map"><iframe src="https://www.google.com/maps?q=1016+N+Mulberry+St,+Elizabethtown,+KY+42701&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Map of the N. Mulberry St store, Elizabethtown, KY 42701"></iframe></div>
+        <div class="loc-map" data-src="https://www.google.com/maps?q=1016+N+Mulberry+St,+Elizabethtown,+KY+42701&amp;output=embed" data-title="Map of the N. Mulberry St store, Elizabethtown, KY 42701"><button type="button" class="map-load"><svg class="ico"><use href="#i-pin"/></svg>Show map</button><noscript><iframe src="https://www.google.com/maps?q=1016+N+Mulberry+St,+Elizabethtown,+KY+42701&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Map of the N. Mulberry St store, Elizabethtown, KY 42701"></iframe></noscript></div>
       </div></article>
       <article class="loc" data-hours="1-5:9-18;6:9-13"><div class="loc-in">
         <p class="town-name">Elizabethtown</p>
@@ -93,7 +95,7 @@
         <p class="today" hidden></p>
         <p class="fax">Fax: 270-234-0101</p>
         <div class="loc-acts"><a class="btn btn-sm btn-sun" href="tel:+12707390303"><svg class="ico"><use href="#i-phone"/></svg>(270) 739-0303</a><a class="btn btn-sm btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=1239+Woodland+Dr+Ste+102+Elizabethtown+KY+42701" rel="noopener noreferrer" target="_blank" aria-label="Directions to Woodland Dr (opens Google Maps)"><svg class="ico"><use href="#i-pin"/></svg>Directions</a></div>
-        <div class="loc-map"><iframe src="https://www.google.com/maps?q=1239+Woodland+Dr+Ste+102,+Elizabethtown,+KY+42701&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Map of the Woodland Dr store, Elizabethtown, KY 42701"></iframe></div>
+        <div class="loc-map" data-src="https://www.google.com/maps?q=1239+Woodland+Dr+Ste+102,+Elizabethtown,+KY+42701&amp;output=embed" data-title="Map of the Woodland Dr store, Elizabethtown, KY 42701"><button type="button" class="map-load"><svg class="ico"><use href="#i-pin"/></svg>Show map</button><noscript><iframe src="https://www.google.com/maps?q=1239+Woodland+Dr+Ste+102,+Elizabethtown,+KY+42701&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Map of the Woodland Dr store, Elizabethtown, KY 42701"></iframe></noscript></div>
       </div></article>
       <article class="loc" data-hours="1-5:9-19;6:9-15;0:13-17"><div class="loc-in">
         <p class="town-name">Elizabethtown</p>
@@ -104,7 +106,7 @@
         <p class="today" hidden></p>
         <p class="fax">Fax: 270-982-2183</p>
         <div class="loc-acts"><a class="btn btn-sm btn-sun" href="tel:+12709820303"><svg class="ico"><use href="#i-phone"/></svg>(270) 982-0303</a><a class="btn btn-sm btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=1028+N+Dixie+Ave+Ste+100+Elizabethtown+KY+42701" rel="noopener noreferrer" target="_blank" aria-label="Directions to N. Dixie Ave (opens Google Maps)"><svg class="ico"><use href="#i-pin"/></svg>Directions</a></div>
-        <div class="loc-map"><iframe src="https://www.google.com/maps?q=1028+N+Dixie+Ave+Ste+100,+Elizabethtown,+KY+42701&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Map of the N. Dixie Ave store, Elizabethtown, KY 42701"></iframe></div>
+        <div class="loc-map" data-src="https://www.google.com/maps?q=1028+N+Dixie+Ave+Ste+100,+Elizabethtown,+KY+42701&amp;output=embed" data-title="Map of the N. Dixie Ave store, Elizabethtown, KY 42701"><button type="button" class="map-load"><svg class="ico"><use href="#i-pin"/></svg>Show map</button><noscript><iframe src="https://www.google.com/maps?q=1028+N+Dixie+Ave+Ste+100,+Elizabethtown,+KY+42701&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Map of the N. Dixie Ave store, Elizabethtown, KY 42701"></iframe></noscript></div>
       </div></article>
       <article class="loc" data-hours="1-5:9-19;6:9-15"><div class="loc-in">
         <p class="town-name">Radcliff</p>
@@ -114,7 +116,7 @@
         <p class="today" hidden></p>
         <p class="fax">Fax: 270-352-0101</p>
         <div class="loc-acts"><a class="btn btn-sm btn-sun" href="tel:+12703520303"><svg class="ico"><use href="#i-phone"/></svg>(270) 352-0303</a><a class="btn btn-sm btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=189+E+Lincoln+Trail+Blvd+Radcliff+KY+40160" rel="noopener noreferrer" target="_blank" aria-label="Directions to E Lincoln Trail Blvd (opens Google Maps)"><svg class="ico"><use href="#i-pin"/></svg>Directions</a></div>
-        <div class="loc-map"><iframe src="https://www.google.com/maps?q=189+E+Lincoln+Trail+Blvd,+Radcliff,+KY+40160&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Map of the E Lincoln Trail Blvd store, Radcliff, KY 40160"></iframe></div>
+        <div class="loc-map" data-src="https://www.google.com/maps?q=189+E+Lincoln+Trail+Blvd,+Radcliff,+KY+40160&amp;output=embed" data-title="Map of the E Lincoln Trail Blvd store, Radcliff, KY 40160"><button type="button" class="map-load"><svg class="ico"><use href="#i-pin"/></svg>Show map</button><noscript><iframe src="https://www.google.com/maps?q=189+E+Lincoln+Trail+Blvd,+Radcliff,+KY+40160&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Map of the E Lincoln Trail Blvd store, Radcliff, KY 40160"></iframe></noscript></div>
       </div></article>
       <article class="loc" data-hours="1-5:9-18;6:9-13"><div class="loc-in">
         <p class="town-name">Vine Grove</p>
@@ -124,7 +126,7 @@
         <p class="today" hidden></p>
         <p class="fax">Fax: 270-877-1333</p>
         <div class="loc-acts"><a class="btn btn-sm btn-sun" href="tel:+12708775111"><svg class="ico"><use href="#i-phone"/></svg>(270) 877-5111</a><a class="btn btn-sm btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=107+Crutcher+St+Vine+Grove+KY+40175" rel="noopener noreferrer" target="_blank" aria-label="Directions to Crutcher St (opens Google Maps)"><svg class="ico"><use href="#i-pin"/></svg>Directions</a></div>
-        <div class="loc-map"><iframe src="https://www.google.com/maps?q=107+Crutcher+St,+Vine+Grove,+KY+40175&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Map of the Crutcher St store, Vine Grove, KY 40175"></iframe></div>
+        <div class="loc-map" data-src="https://www.google.com/maps?q=107+Crutcher+St,+Vine+Grove,+KY+40175&amp;output=embed" data-title="Map of the Crutcher St store, Vine Grove, KY 40175"><button type="button" class="map-load"><svg class="ico"><use href="#i-pin"/></svg>Show map</button><noscript><iframe src="https://www.google.com/maps?q=107+Crutcher+St,+Vine+Grove,+KY+40175&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Map of the Crutcher St store, Vine Grove, KY 40175"></iframe></noscript></div>
       </div></article>
       <aside class="loc loc-promo"><div class="loc-in">
         <span class="promo-ic"><svg><use href="#i-van"/></svg></span>
