@@ -267,8 +267,48 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ---------- Email links: assembled at runtime so scrapers can't harvest them ---------- */
   document.querySelectorAll('a[data-m][data-d]').forEach((a) => {
+    const addr = `${a.dataset.m}@${a.dataset.d}`;
     const subject = a.dataset.subject || 'Employment application';
-    a.href = `mailto:${a.dataset.m}@${a.dataset.d}?subject=${encodeURIComponent(subject)}`;
+    a.href = `mailto:${addr}?subject=${encodeURIComponent(subject)}`;
+
+    // Also show the address with a Copy button, for computers with no mail app set up
+    const row = document.createElement('p');
+    row.className = 'email-copy';
+    const text = document.createElement('span');
+    text.className = 'email-addr';
+    text.textContent = addr;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'copy-btn';
+    btn.textContent = 'Copy';
+    btn.setAttribute('aria-label', `Copy email address ${addr}`);
+    const status = document.createElement('span');
+    status.className = 'sr-only';
+    status.setAttribute('aria-live', 'polite');
+    row.append(text, btn, status);
+    a.after(row);
+
+    let resetTimer = 0;
+    btn.addEventListener('click', async () => {
+      let ok = false;
+      try {
+        await navigator.clipboard.writeText(addr);
+        ok = true;
+      } catch {
+        // Older browsers or non-secure pages: select the text and use the legacy copy command
+        const range = document.createRange();
+        range.selectNodeContents(text);
+        const sel = getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        ok = document.execCommand('copy');
+      }
+      btn.textContent = ok ? 'Copied!' : 'Selected';
+      btn.classList.toggle('done', ok);
+      status.textContent = ok ? 'Email address copied' : 'Address selected, press Command C or Control C to copy';
+      clearTimeout(resetTimer);
+      resetTimer = setTimeout(() => { btn.textContent = 'Copy'; btn.classList.remove('done'); status.textContent = ''; }, 2200);
+    });
   });
 
   /* ---------- Hero parallax: desktop mouse only, rAF-throttled ---------- */
