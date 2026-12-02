@@ -1,73 +1,122 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Page Not Found — Inspire ApotheCare Pharmacy</title>
-  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@600;700&family=Noto+Sans:wght@400;500&display=swap" rel="stylesheet" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src 'none';" />
-  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
-  <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <script>
-    // GitHub Pages clean URL support — whitelist only
-    var validPages = ['index', 'locations', 'careers', 'privacy', 'accessibility'];
-    var path = window.location.pathname.replace(/^\//, '').replace(/\/$/, '');
-    if (path && validPages.indexOf(path) !== -1) {
-      window.location.replace('/' + path + '.html');
-    }
-  </script>
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: 'Noto Sans', system-ui, sans-serif;
-      background: #faf8f9;
-      color: #3d3347;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      min-height: 100vh;
-      padding: 2rem;
-      text-align: center;
-    }
-    .logo { max-width: 200px; margin-bottom: 2rem; }
-    h1 {
-      font-family: 'Figtree', system-ui, sans-serif;
-      font-size: 2rem;
-      color: #D6186E;
-      margin-bottom: 0.5rem;
-    }
-    p { font-size: 1.125rem; margin-bottom: 1.5rem; max-width: 480px; line-height: 1.6; }
-    .actions { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
-    .actions a {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.75rem 1.5rem;
-      border-radius: 8px;
-      font-weight: 500;
-      text-decoration: none;
-      font-size: 1rem;
-      transition: opacity 0.2s;
-    }
-    .actions a:hover { opacity: 0.85; }
-    .btn-home { background: #D6186E; color: #fff; }
-    .btn-call { background: #f0e6ec; color: #D6186E; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src 'none';" />
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Page Not Found — Inspire ApotheCare Pharmacy</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.css?v=6">
+<link rel="expect" href="#main" blocking="render">
+<script src="/js/404-redirect.js"></script>
+<script src="/js/main.js?v=7"></script>
 </head>
-<body>
-  <a href="/">
-    <img src="assets/images/Logo.png" alt="Inspire ApotheCare Pharmacy" class="logo" width="200" height="55" />
-  </a>
-  <h1>Page Not Found</h1>
-  <p>Sorry, we couldn't find the page you're looking for. Let's get you back on track.</p>
-  <div class="actions">
-    <a href="/" class="btn-home">Go Home</a>
-    <a href="/locations" class="btn-home">Locations</a>
-    <a href="tel:+12707630303" class="btn-call">Call (270) 763-0303</a>
+<body class="page-404">
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.2 13.9-1.2 8.1 5-3 5 3-1.2-8.1"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="3"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to main content</a>
+
+
+<header class="site-header" id="top">
+  <div class="wrap head-in">
+    <a href="/" class="brand"><img src="/assets/images/Logo.png" alt="Inspire ApotheCare Pharmacy, home" width="176" height="32"></a>
+    <nav aria-label="Main">
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><svg class="ico mb-ico" viewBox="0 0 24 24" aria-hidden="true"><path class="mb-l1" d="M4 7h16"/><path class="mb-l2" d="M4 12h16"/><path class="mb-l3" d="M4 17h16"/></svg><span class="mb-label">Menu</span></button>
+      <ul id="menu" class="menu">
+        <li><a href="/#services">Services</a></li>
+        <li><a href="/locations">Locations</a></li>
+        <li><a href="/#about">About us</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="/careers">Careers</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-call" href="tel:+12707630303"><svg class="ico ring"><use href="#i-phone"/></svg><span>Call a store</span></a>
   </div>
+</header>
+
+<main id="main">
+<section class="nf" aria-labelledby="page-h">
+  <div class="blob" aria-hidden="true"></div>
+  <div class="wrap nf-in">
+    <div class="nf-art">
+      <span class="nf-4 n1" aria-hidden="true">4</span>
+      <button type="button" class="nf-pill" aria-label="Tap the capsule">
+        <span class="cap cap-top"></span><span class="cap cap-bot"></span>
+        <span class="granules" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      </button>
+      <span class="nf-4 n2" aria-hidden="true">4</span>
+    </div>
+    <p class="eyebrow">Error 404 · page not found</p>
+    <h1 id="page-h">This page wandered off</h1>
+    <p class="nf-lede">Even our delivery driver couldn't find this address. Let's get you back on track.</p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="/">Go to the homepage</a>
+      <a class="btn btn-alt" href="/locations">Find a store</a>
+    </div>
+  </div>
+  <div class="nf-road">
+    <div class="nf-post" aria-hidden="true"><span class="nf-sign">???</span></div>
+    <div class="nf-lane" aria-hidden="true"></div>
+    <button type="button" class="nf-van" aria-label="Honk the delivery van's horn">
+      <span class="nf-bubble" aria-live="polite">?</span>
+      <svg class="nf-van-svg" viewBox="0 0 96 54" aria-hidden="true">
+        <g class="van-body">
+          <path d="M6 12a6 6 0 0 1 6-6h46v34H6Z" fill="#CC1466"/>
+          <path d="M58 16h16l14 14v10H58Z" fill="#E33D84"/>
+          <path d="M62 20h11l9 9H62Z" fill="#D9F5EE"/>
+          <rect x="20" y="15" width="22" height="16" rx="4" fill="#fff"/>
+          <path d="M31 18.5v9M26.5 23h9" stroke="#CC1466" stroke-width="3" stroke-linecap="round"/>
+          <rect class="nf-light" x="84" y="33" width="6" height="4" rx="1.5" fill="#FFD766"/>
+        </g>
+        <g class="wheel w1"><circle cx="24" cy="42" r="8" fill="#2A2140"/><circle cx="24" cy="42" r="3.2" fill="#fff"/><path d="M24 35.5v3" stroke="#fff" stroke-width="2" stroke-linecap="round"/></g>
+        <g class="wheel w2"><circle cx="72" cy="42" r="8" fill="#2A2140"/><circle cx="72" cy="42" r="3.2" fill="#fff"/><path d="M72 35.5v3" stroke="#fff" stroke-width="2" stroke-linecap="round"/></g>
+      </svg>
+    </button>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img src="/assets/images/Logo.png" alt="Inspire ApotheCare Pharmacy" width="198" height="36" loading="lazy">
+      <p>Independent pharmacy serving Elizabethtown, Radcliff &amp; Vine Grove, delivering personal care, trusted expertise and a community connection.</p>
+    </div>
+    <div><h3>Services</h3><ul><li><a href="/#services">Prescription filling</a></li><li><a href="/#services">Compounding</a></li><li><a href="/#delivery">Delivery</a></li><li><a href="/#services">Vaccines</a></li></ul></div>
+    <div><h3>Visit</h3><ul><li><a href="/locations">Locations &amp; hours</a></li><li><a href="/careers">Careers</a></li><li><a href="/#faq">FAQ</a></li><li><a href="tel:+12707630303">Call us</a></li></ul></div>
+    <div><h3>Connect</h3><ul><li><a href="https://www.yelp.com/biz/inspire-rx-pharmacy-elizabethtown" rel="noopener noreferrer" target="_blank">Yelp</a></li><li><a href="https://search.google.com/local/reviews?placeid=ChIJkesZc5rvaIgRXJ3IbqMy4Kc" rel="noopener noreferrer" target="_blank">Google reviews</a></li></ul></div>
+  </div>
+  <div class="wrap foot-base">
+    <p>© 2026 Inspire ApotheCare Pharmacy · Elizabethtown, KY</p>
+    <p><a href="/privacy">Privacy</a> · <a href="/accessibility">Accessibility</a></p>
+  </div>
+</footer>
+
+<div class="mobile-bar" aria-label="Quick actions">
+  <a class="btn btn-primary" href="tel:+12707630303"><svg class="ico"><use href="#i-phone"/></svg>Call</a>
+  <a class="btn btn-alt" href="/locations"><svg class="ico"><use href="#i-pin"/></svg>Stores</a>
+</div>
+
 </body>
 </html>
