@@ -105,7 +105,9 @@ document.addEventListener('DOMContentLoaded', () => {
   sheet.addEventListener('cancel', (e) => { e.preventDefault(); closeSheet(); }); // Esc, animated
   sheet.querySelectorAll('.cs-list a').forEach((a) => a.addEventListener('click', () => setTimeout(closeSheet, 300)));
 
-  const pickerTriggers = '.site-header a[href^="tel:"], .mobile-bar a[href^="tel:"], .hero a[href^="tel:"], .ins a[href^="tel:"], .cta-sec a[href^="tel:"]';
+  // General call buttons. Store cards keep their own direct numbers, and a number
+  // written inside a sentence stays that exact number.
+  const pickerTriggers = '.site-header a[href^="tel:"], .mobile-bar a[href^="tel:"], .hero a[href^="tel:"], .ins a[href^="tel:"], .cta-sec a[href^="tel:"], .help-list a[href^="tel:"], .site-footer a[href^="tel:"]';
   document.querySelectorAll(pickerTriggers).forEach((a) => {
     if (a.hasAttribute('data-direct')) return;
     a.setAttribute('aria-haspopup', 'dialog');
